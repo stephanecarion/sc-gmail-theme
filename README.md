@@ -4,6 +4,10 @@
 
 This CSS script removes visual clutter, applies a modern "Glassmorphism" effect, and rounds off harsh corners to give Gmail a softer, more polished look.
 
+## 📸 Screenshots
+
+![Gmail Theme Preview Main](https://i.imgur.com/qLofrj2.png)
+
 ## ✨ Features
 
 * **Modern UI:** Rounded corners on emails, search bars, and buttons.
