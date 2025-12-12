@@ -30,7 +30,7 @@ We recommend using **User JavaScript and CSS** for Chrome/Edge/Brave.
 1. Open **Gmail** (mail.google.com) in your browser.
 2. Click the **User JavaScript and CSS** extension icon in your browser toolbar.
 3. Click the **"Add New"** button (usually on the sidebar).
-4. In the right-hand pane labeled **CSS**, paste the entire CSS code.
+4. In the right-hand pane labeled **CSS**, paste the entire CSS code from sc-gmail-theme.css
    * *Note: Leave the JavaScript pane empty.*
 5. Click **Save** (or press `Ctrl` + `S`).
 6. Reload your Gmail tab to see the changes immediately.
