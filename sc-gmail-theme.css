@@ -1,0 +1,270 @@
+/* ==========================================================================
+   SC GMAIL CUSTOM THEME
+   ========================================================================== */
+
+:root {
+  /* -- Configuration Variables -- */
+  --theme-color: #4d90f0;
+  
+  /* Zoom Levels */
+  --mail-list-zoom: 90%;
+  --content-zoom: 110%; /* Fixed duplicate definition (chose the larger one) */
+  --composer-zoom: 110%;
+}
+
+/* ==========================================================================
+   1. GLOBAL & LAYOUT
+   ========================================================================== */
+
+/* Main Background */
+.bkK > .nH {
+  background-color: rgba(255, 255, 255, 1) !important;
+  border-radius: 12px !important;
+}
+
+/* Hide Top-Right Buttons (Help, Settings, App Launcher, etc.) */
+.gb_J.gb_vd.gb_1,
+.gb_se.gb_h.gb_Ed.t6 {
+  display: none;
+}
+
+/* ==========================================================================
+   2. HEADER & SEARCH BAR
+   ========================================================================== */
+
+/* Search Bar Container */
+form.bas {
+  border-radius: 8px;
+  box-sizing: border-box;
+  min-height: 48px;
+}
+
+/* Center the search input */
+.gb_1d.gb_Le .gb_Ke .gb_Fd {
+  margin: 0 auto !important;
+}
+
+/* Search Input Text */
+.gb_3a .gb_Fd .gb_ze {
+  font-size: 14px !important;
+  line-height: 20px !important;
+}
+
+/* ==========================================================================
+   3. SIDEBAR (LEFT MENU)
+   ========================================================================== */
+
+/* Sidebar Width Constraints */
+.aeN {
+  max-width: 220px !important;
+  min-width: 220px !important;
+}
+
+.wT {
+  max-width: 205px !important;
+  min-width: 205px !important;
+}
+
+/* Sidebar Item Typography */
+.TO .nU > .n0, 
+.TO.NQ .nU > .n0, 
+.TO.nZ .nU > .n0, 
+.ah9 > .CJ, 
+.n3 > .CL > .CK {
+  font-size: 0.8rem;
+  letter-spacing: -0.3px;
+}
+
+/* Sidebar Item Spacing & Shape */
+.TK {
+  padding-left: 12px;
+  width: auto !important;
+}
+
+.TN {
+  padding-left: 12px;
+}
+
+.TK .TO {
+  border-radius: 6px !important;
+}
+
+/* "Compose" (Write) Button Container */
+.WR .z0 {
+  height: 40px !important;
+  padding-left: 10px !important;
+}
+
+/* "Compose" Button Styling */
+.z0 > .L3 {
+  box-shadow: none !important;
+  border-radius: 8px !important;
+}
+
+.WR .z0 > .L3 {
+  height: 40px !important;
+  background: var(--theme-color);
+  color: #fff;
+  font-weight: bold;
+  letter-spacing: -0.5px;
+}
+
+/* Custom Icon for Compose Button */
+.WR .z0 > .L3::before, 
+.WR.anZ .z0 > .L3::before {
+  background-image: url('https://stcrn.fr/icones/write.png');
+  background-size: contain;
+}
+
+/* Compose Button Hover State */
+.z0 > .L3:hover, 
+.z0 > .T-I-KE.L3:focus {
+  box-shadow: none;
+  background: var(--theme-color);
+}
+
+/* ==========================================================================
+   4. MAIL LIST (INBOX)
+   ========================================================================== */
+
+/* Zoom adjustment for the list */
+.F {
+  zoom: var(--mail-list-zoom) !important;
+}
+
+/* Left padding for the list container */
+.G-atb {
+  padding-left: 28px !important;
+}
+
+/* Individual Mail Item (Row) */
+.yO {
+  background-color: transparent !important;
+  background: transparent !important;
+  padding: 12px 0 !important;
+}
+
+/* Selected Mail Item */
+.btb {
+  box-shadow: 0 0 0 #fff !important;
+  background-color: #eee !important;
+  border-radius: 10px !important;
+}
+
+/* Hide drag handles or selection indicators */
+td.oZ-x3::before, 
+td.TC::before {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+/* Selection Checkbox/Star Area */
+.zA > .PE.PF::before {
+  /* Note: This sets the color, but the rule below hides it. 
+     Uncomment the display property below to hide completely. */
+  background-color: var(--theme-color); 
+  display: none; 
+}
+
+/* Hover effects on Mail Rows */
+.zA {
+  box-shadow: none !important;
+}
+
+.zA:hover {
+  box-shadow: none !important;
+  background-color: #f9f9f9 !important;
+  border-radius: 10px !important;
+}
+
+/* Hover effect on already selected items */
+.zA.btb.aqw:hover {
+  background-color: #eee !important;
+}
+
+/* Mail Content Padding fixes */
+.Nm .Nu, 
+.S2 .Nu {
+  padding-left: 15px !important;
+  padding-top: 16px !important;
+}
+
+/* ==========================================================================
+   5. EMAIL CONTENT (READING VIEW)
+   ========================================================================== */
+
+/* Zoom adjustment for email content */
+.ii {
+  zoom: var(--content-zoom) !important;
+}
+
+/* Remove right border on threads */
+.Nm .Nt {
+  border-right: 0 !important;
+}
+
+/* ==========================================================================
+   6. COMPOSE WINDOW
+   ========================================================================== */
+
+/* Zoom adjustment for composer */
+.Au {
+  zoom: var(--composer-zoom) !important;
+}
+
+/* Send Button & Primary Actions */
+.gU .v7.T-I:not(.btz), 
+.gU .hG:not(.v6) {
+  background-color: var(--theme-color);
+}
+
+/* Glassmorphism Effect on Header */
+.Hy.Hy .m {
+  backdrop-filter: blur(20px);
+  background-color: rgba(255, 255, 255, 0.6) !important; /* Hex #FFFFFF99 converted to rgba */
+}
+
+/* Rounding corners of the split buttons (Send + Arrow) */
+.gU .btA .v7.T-I, 
+.gU .btA .v7.T-I::before {
+  border-bottom-left-radius: 8px !important;
+  border-top-left-radius: 8px !important;
+}
+
+.gU .btA .hG, 
+.gU .btA .hG::before {
+  border-bottom-right-radius: 8px !important;
+  border-top-right-radius: 8px !important;
+}
+
+/* Hover effects on composer icons */
+.gU .J-Z-I:hover::before, 
+.gU .J-JN-M-I:hover::before, 
+.gU .J-Z-I::before, 
+.gU .J-JN-M-I::before, 
+.gU .J-Z-I:focus::before, 
+.gU .J-JN-M-I:focus::before {
+  border-radius: 6px !important;
+}
+
+/* Composer Window Container Shadow/Border */
+.Hd {
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.133) !important; /* Hex #00000022 converted */
+  border-bottom: 0 !important;
+}
+
+/* Attachment area radius */
+.aZ > .J-Z {
+  border-radius: 8px;
+}
+
+/* ==========================================================================
+   7. CONTEXT MENUS (RIGHT CLICK)
+   ========================================================================== */
+
+.J-M {
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.133) !important;
+  border-radius: 10px !important;
+  backdrop-filter: blur(20px);
+  background-color: rgba(255, 255, 255, 0.6);
+}
